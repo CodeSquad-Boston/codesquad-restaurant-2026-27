@@ -1,0 +1,23 @@
+{
+  "name": "codesquad-restaurant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeSquad Restaurant: a 20-developer MERN + AI group project. Diner app, kitchen app, Squad Rewards.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "workspaces": ["shared", "server", "client", "e2e"],
+  "scripts": {
+    "dev": "concurrently -n api,web -c red,blue \"npm run dev -w server\" \"npm run dev -w client\"",
+    "dev:client": "npm run dev -w client",
+    "seed": "npm run seed -w server",
+    "test": "npm test -w shared && npm test -w server",
+    "test:e2e": "npm test -w e2e",
+    "build": "npm run build -w client",
+    "issues": "node scripts/create-issues.mjs",
+    "skills:sync": "node scripts/sync-skills.mjs",
+    "skills:check": "node scripts/sync-skills.mjs --check"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

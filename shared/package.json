@@ -1,0 +1,14 @@
+{
+  "name": "@codesquad/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Code shared by client and server: constants, money math, geo, badges, seed data. Owned by the Platform Guild.",
+  "exports": {
+    ".": "./src/index.js",
+    "./seed-data": "./src/seed-data/index.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  }
+}

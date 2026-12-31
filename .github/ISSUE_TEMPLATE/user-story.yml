@@ -1,0 +1,35 @@
+name: User story
+description: A ticket from the CodeSquad Restaurant backlog
+title: "[SQUAD-00] Short title"
+labels: ["story"]
+body:
+  - type: dropdown
+    id: squad
+    attributes:
+      label: Squad
+      options: [FOH - Front of House, BOH - Back of House, RWD - Squad Rewards, PLT - Platform Guild]
+    validations: { required: true }
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      placeholder: As a <who>, I want <what>, so that <why>.
+    validations: { required: true }
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkboxes. The PR is done when every box is ticked.
+      value: |
+        - [ ]
+        - [ ]
+    validations: { required: true }
+  - type: input
+    id: mockup
+    attributes:
+      label: Mock-up screen
+      placeholder: D1, K3, R2...
+  - type: input
+    id: points
+    attributes:
+      label: Points (1, 2, 3, 5, 8)

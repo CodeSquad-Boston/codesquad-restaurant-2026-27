@@ -1,0 +1,41 @@
+# Who must review changes to which folders. Replace the @handles with real GitHub teams or usernames.
+# Create teams at github.com/orgs/<your-org>/teams: foh, boh, rwd, platform-guild, teaching-fellows.
+
+*                                   @CodeSquad-Boston/teaching-fellows
+
+# Front of House
+/client/src/features/diner/         @CodeSquad-Boston/foh
+/server/src/routes/orders.routes.js @CodeSquad-Boston/foh
+/server/src/routes/payments.routes.js @CodeSquad-Boston/foh
+/e2e/tests/diner/                   @CodeSquad-Boston/foh
+
+# Back of House
+/client/src/features/kitchen/       @CodeSquad-Boston/boh
+/server/src/routes/kitchen.routes.js @CodeSquad-Boston/boh
+/server/src/routes/inventory.routes.js @CodeSquad-Boston/boh
+/server/src/routes/menu.routes.js   @CodeSquad-Boston/boh
+/server/src/routes/purchaseOrders.routes.js @CodeSquad-Boston/boh
+/e2e/tests/kitchen/                 @CodeSquad-Boston/boh
+
+# Squad Rewards
+/client/src/features/rewards/       @CodeSquad-Boston/rwd
+/server/src/routes/rewards.routes.js @CodeSquad-Boston/rwd
+/server/src/routes/photos.routes.js @CodeSquad-Boston/rwd
+/e2e/tests/rewards/                 @CodeSquad-Boston/rwd
+
+# Shared contracts: a change here can break every squad
+/shared/                            @CodeSquad-Boston/platform-guild
+/server/src/app.js                  @CodeSquad-Boston/platform-guild
+/server/src/models/                 @CodeSquad-Boston/platform-guild
+/client/src/shared/                 @CodeSquad-Boston/platform-guild
+/client/src/App.jsx                 @CodeSquad-Boston/platform-guild
+/docs/API.md                        @CodeSquad-Boston/platform-guild
+
+# Vendors are "someone else's code"
+/server/src/sandbox/                @CodeSquad-Boston/teaching-fellows
+
+# Agent rules and skills: changes affect how every student's agent behaves
+/AGENTS.md                          @CodeSquad-Boston/teaching-fellows
+/CLAUDE.md                          @CodeSquad-Boston/teaching-fellows
+/.agents/                           @CodeSquad-Boston/teaching-fellows
+/.claude/                           @CodeSquad-Boston/teaching-fellows

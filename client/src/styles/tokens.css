@@ -1,0 +1,74 @@
+/* =================================================================
+   CodeSquad Restaurant design tokens.
+   These match the mock-ups exactly. Use the variables, never raw hex,
+   so the whole app can change in one place. Owned by the Platform Guild.
+   ================================================================= */
+:root {
+  /* Brand */
+  --color-brand: #d7263d; /* CodeSquad red: primary buttons, links, active nav */
+  --color-brand-dark: #a61b2e;
+  --color-brand-soft: #fde8eb;
+
+  /* Neutrals (warm, diner-y) */
+  --color-bg: #fff8f1;
+  --color-surface: #ffffff;
+  --color-line: #ede4da;
+  --color-ink: #1b1b1f;
+  --color-ink-soft: #5b5b66;
+  --color-ink-faint: #9a948c;
+
+  /* Status */
+  --color-success: #1f9d55;
+  --color-success-soft: #e3f5ea;
+  --color-warning: #d98a00;
+  --color-warning-soft: #fff1d6;
+  --color-danger: #d7263d;
+  --color-danger-soft: #fde8eb;
+  --color-info: #2563eb;
+
+  /* Squad Rewards */
+  --color-gold: #f2b705;
+  --color-gold-soft: #fff6d6;
+  --color-plum: #5b2a86;
+  --color-plum-soft: #efe6f7;
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.5rem;
+
+  /* Space (multiples of 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(27 27 31 / 6%), 0 8px 24px rgb(27 27 31 / 6%);
+}
+
+/* The kitchen runs on a wall-mounted screen in a bright, hot room: dark theme, big type. */
+[data-theme='kitchen'] {
+  --color-bg: #14161b;
+  --color-surface: #1e2129;
+  --color-line: #2c303a;
+  --color-ink: #f2f2f5;
+  --color-ink-soft: #a6acba;
+  --color-ink-faint: #6b7180;
+  --color-brand-soft: #3a1a20;
+  --color-success-soft: #173826;
+  --color-warning-soft: #3d2e0d;
+  --color-danger-soft: #3d151b;
+}
